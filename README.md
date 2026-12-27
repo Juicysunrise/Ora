@@ -8,11 +8,11 @@ A minimalist prayer-times web app inspired by the design language of Nothing OS.
 
 ### Light Theme
 
-![Ora Light Theme](screenshot-light.png)
+![Ora Light Theme](Screenshot-Light.png)
 
 ### Dark Theme
 
-![Ora Dark Theme](screenshot-dark.png)
+![Ora Dark Theme](Screenshot-Dark.png)
 
 ## About
 
